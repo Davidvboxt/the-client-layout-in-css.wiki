@@ -1,5 +1,13 @@
 Welcome to the the-client-layout-in-css wiki!
 
+
+
+![schets-3](https://user-images.githubusercontent.com/112856021/195821170-9f2e8a12-6c40-42a0-b4bb-4da5ebfc9a56.jpeg)
+
+
+
+
+
 ## #1
 Hiervoor gebruikte ik een media query om ervoor te zorgen dat als het mobile form is dat het niet meer grid is zodat dat onder elkaar komt te staan. 
 Dit doe ik doormiddel van min-width: 40em. Ik geef de grid 3 rows en 2 columns ne de header of footer geef ik een span 2.
